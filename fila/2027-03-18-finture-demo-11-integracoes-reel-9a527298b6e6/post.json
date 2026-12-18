@@ -1,0 +1,12 @@
+{
+  "tipo": "reel",
+  "rotulo": "18-qui-finture-demo-11-integracoes-reel",
+  "publicar_em": "2027-03-18T12:00:00-03:00",
+  "video": "video.mp4",
+  "imagens": [
+    "video.mp4",
+    "capa.jpg"
+  ],
+  "legenda": "Vou ter que falar com cada seguradora? Um portal, um login e um formulário para cada uma consomem a semana do seu time.\n\nQuando o escritório opera sozinho, cada fornecedor vira uma conversa à parte. O tempo que deveria ir para o cliente vai para o portal seguinte.\n\nCom a operação integrada, o escritório fala com um lugar só. Por trás, a Finture tem mais de 50 seguradoras, operadoras, administradoras e bancos integrados à infraestrutura (fonte: finture.app). O pedido sai da esteira, o desk operacional cuida das cotações e o retorno volta para a ficha do cliente. E os sistemas do escritório se conectam pela API, cada acesso com as suas permissões.\n\nA plataforma reúne as opções. Quem recomenda ao cliente é o seu assessor.\n\nDemos Finture: a plataforma funcionando, com dados fictícios.\n\nConverse com a Finture: finture.app\n\n#escritoriodeinvestimentos #familyoffice #seguros #assessoriadeinvestimentos #tecnologia",
+  "capa": "capa.jpg"
+}
